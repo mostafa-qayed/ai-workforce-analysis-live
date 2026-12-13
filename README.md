@@ -3,6 +3,9 @@
 A static rebuild of the Power BI report as plain HTML, CSS and JavaScript with Plotly for the charts.
 No framework, no build step, no server.
 
+## Demo: 
+https://mostafa-qayed.github.io/ai-workforce-analysis-live/
+
 ## Pages
 
 | File                 | Page               |

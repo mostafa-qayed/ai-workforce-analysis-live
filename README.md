@@ -3,10 +3,6 @@
 A static rebuild of the Power BI report as plain HTML, CSS and JavaScript with Plotly for the charts.
 No framework, no build step, no server.
 
-## Run it
-
-Open `index.html` in a browser. Everything else loads from the same folder.
-
 ## Pages
 
 | File                 | Page               |
